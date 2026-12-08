@@ -13,15 +13,15 @@ Entry for the make.fun bounty **One-Line Memecoin Pitch**
 
 ## The pitch
 
-> PlantWateringCoin pays 12 tokens per fern watered on time, verified by 2,048 very judgmental succulents, and the fern you forgot is now your landlord.
+> FernCoin pays 12 tokens per fern watered on time, verified by 2,048 judgmental succulents, and the fern you forgot is now your landlord.
 
-One sentence, 150 characters — one invented memecoin, pitched with a
+One sentence, 136 characters — one invented memecoin, pitched with a
 completely straight face. No coin is bought, sold or promoted; the whole
 contest is the name and the line.
 
 ## How it works
 
 `main.py` writes that exact line to `/output/entry.txt` — no trailing
-newline, so the sealed gate counts exactly 150 characters (the gate
+newline, so the sealed gate counts exactly 136 characters (the gate
 allows 1–160). The program is fully deterministic: no clock, no random
 numbers, no network. Running it twice produces byte-identical output.

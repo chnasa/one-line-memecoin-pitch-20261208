@@ -11,8 +11,8 @@ import os
 import sys
 
 ENTRY = (
-    "PlantWateringCoin pays 12 tokens per fern watered on time, "
-    "verified by 2,048 very judgmental succulents, "
+    "FernCoin pays 12 tokens per fern watered on time, "
+    "verified by 2,048 judgmental succulents, "
     "and the fern you forgot is now your landlord."
 )
 
